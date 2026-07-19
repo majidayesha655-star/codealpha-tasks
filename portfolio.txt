@@ -1,0 +1,5 @@
+Stock Portfolio Summary
+------------------------
+TSLA: 4 shares × $250 = $1000
+
+Total Investment Value = $1000
